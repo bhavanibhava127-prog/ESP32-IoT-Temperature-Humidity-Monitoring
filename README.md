@@ -1,94 +1,101 @@
-IoT-Based Smart Temperature and Humidity Monitoring System Using ESP32 and DHT22 with ThingSpeak Cloud Integration
+ IoT-Based Smart Temperature and Humidity Monitoring System Using ESP32 and DHT22 with ThingSpeak Cloud Integration
 
-1. Project Overview
+---
 
-This project is an IoT-based environmental monitoring system using ESP32 and DHT22 sensor to measure temperature and humidity.
+1. PROJECT OVERVIEW
 
-The sensor readings are transmitted to the ThingSpeak cloud platform through WiFi for remote monitoring.
+This project is an IoT-based Environmental Monitoring System using ESP32 and DHT22 sensor to measure temperature and humidity.
 
-2. Objectives
+The sensor readings are transmitted to the ThingSpeak Cloud Platform through WiFi for remote monitoring.
 
-- Monitor temperature and humidity.
-- Automatically control an LED based on sensor readings.
-- Upload sensor data to ThingSpeak cloud.
-- Demonstrate an IoT-based embedded system.
+2. PROJECT OBJECTIVES
 
-3. Components Used
+- Temperature Monitoring: Monitor surrounding temperature.
+- Humidity Monitoring: Measure environmental humidity.
+- Automatic LED Control: Control an LED based on sensor readings.
+- Cloud Connectivity: Upload sensor data to ThingSpeak.
+- IoT Implementation: Demonstrate an IoT-based embedded system.
+
+3. COMPONENTS USED
 
 - ESP32 Development Board
-- DHT22 Sensor
+- DHT22 Temperature and Humidity Sensor
 - One LED
 - 220Ω Resistor
 - Jumper Wires
 - Wokwi Simulator
 - ThingSpeak Cloud Platform
 
-4. Pin Configuration
+4. PIN CONFIGURATION
 
 Component| ESP32 Pin
 DHT22 DATA| GPIO 15
 LED Positive| GPIO 13
 LED Negative| GND through resistor
 
-5. Working Principle
+5. WORKING PRINCIPLE
 
-The DHT22 sensor measures temperature and humidity.
+The DHT22 Sensor measures temperature and humidity.
 
-When temperature is 30°C or above OR humidity is 60% or above, the LED turns ON.
+- When temperature is 30°C or above, the LED turns ON.
+- When humidity is 60% or above, the LED turns ON.
+- When both values are below their thresholds, the LED remains OFF.
 
-Otherwise, the LED remains OFF.
+The sensor readings are uploaded to the ThingSpeak Cloud through WiFi.
 
-The sensor readings are uploaded to ThingSpeak through WiFi.
-
-6. Software and Libraries
+6. SOFTWARE AND LIBRARIES
 
 - Arduino C++
 - WiFi.h
-- DHT sensor library
+- DHT Sensor Library
 - Adafruit Unified Sensor
-- ThingSpeak library
+- ThingSpeak Library
 
-7. ThingSpeak Cloud Monitoring
+7. THINGSPEAK CLOUD MONITORING
 
 ThingSpeak displays the sensor readings using graphical visualization.
 
 - Field 1: Temperature (°C)
 - Field 2: Humidity (%)
 
-8. Simulation Results
+8. SIMULATION RESULTS
 
-The project was successfully tested using the Wokwi simulator.
+The project was successfully tested using the Wokwi Simulator.
 
-- WiFi Connected: SUCCESS
-- Temperature Reading: SUCCESS
-- Humidity Reading: SUCCESS
-- Automatic LED Control: SUCCESS
-- ThingSpeak Response: 200
-- Cloud Update: SUCCESS
+Function| Result
+WiFi Connection| SUCCESS
+Temperature Reading| SUCCESS
+Humidity Reading| SUCCESS
+Automatic LED Control| SUCCESS
+ThingSpeak Response| 200
+Cloud Data Upload| SUCCESS
 
-9. Project Links
+9. PROJECT LINKS
 
-Wokwi Simulation:
-https://wokwi.com/projects/484468651944155137
+- Wokwi Simulation: https://wokwi.com/projects/484468651944155137
+- ThingSpeak Channel: https://thingspeak.com/channels/3629551
+- GitHub Repository: Add your repository URL here.
 
-ThingSpeak Channel:
-https://thingspeak.com/channels/3629551.
+10. APPLICATIONS
 
-10. Applications
+- Smart Environmental Monitoring
+- Indoor Temperature Monitoring
+- Humidity Monitoring
+- IoT-Based Automation Systems
 
-- Smart environmental monitoring
-- Indoor temperature monitoring
-- Humidity monitoring
-- IoT-based automation
+11. CONCLUSION
 
-11. Conclusion
+This project successfully demonstrates Temperature and Humidity Monitoring, Automatic LED Control, WiFi Connectivity and Cloud Data Transmission using ESP32 and DHT22.
 
-This project demonstrates successful temperature and humidity monitoring, automatic LED control, WiFi connectivity and cloud data transmission using ESP32 and DHT22.
+12. PROJECT STATUS
 
-12. Project Status
+Completed and Successfully Tested
 
-Completed and tested successfully using Wokwi simulation and ThingSpeak cloud integration.
+- Sensor Monitoring: Completed
+- LED Automation: Completed
+- WiFi Connectivity: Completed
+- ThingSpeak Cloud Integration: Completed
 
-13. Author
+13. AUTHOR
 
 Electronics and Communication Engineering Student
